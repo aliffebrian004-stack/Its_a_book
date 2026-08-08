@@ -10,10 +10,10 @@ const CONFIG = {
 
     chat: [
         "Alooww",
-        "maaf boleh ganggu bentar?",
+        "maaf boleh ganggu bentar yaa?",
         "aku sempat mikir lama sebelum bikin ini",
-        "aku da bingung banget nih",
-        "tpi sblom itu aku ada satu pertanyaan..."
+        "jujur aku da bingung banget harus gmna lagi",
+        "tpi sblm itu aku ada satu pertanyaan dehh..."
     ],
 
     pertanyaan: "aku boleh ya dateng ke sana pliss? ❤️",
@@ -30,27 +30,39 @@ makasih ya udah dibolehin walaupun aga maksa
     surat: `
 Hai...
 
-aku di sini aga bingung jujur harus gimana lagi,
+mmmm aku di sini aga bingung jujur harus gimana lagi,
 
 tapi hal yang perlu kamu tau sebenernya aku udh lama nunggu momen ini buat chtan sama kamu.
 
 pliss aku cuma pengen ketemu kamu, ngobrol banyak hal dan apa yang ada di kepala aku tu keluar semua.
 
-cuman kayany kamu nghindar dari aku terus
+cuman aku rasa kamu malah nghindar dari aku ya?
 
-pliss kasih tau aku salahnya dmna aku udah buntu bngt,
+tlong kasih tau dong aku ada salah dmna aku udah buntu bngt,
 
-sbnrny klo kamu tau ak udh banyak perubahan
+jujur ak kepikiran terus.
 
-jadi mending kasih tau aku salahnya dmna biar jadi bahan evaluasi aku kedepannya
+btw yg blom kmu tau ak udh banyak perubahan loh, aku udh banyak belajar dari kesalahan aku
 
-kamu juga kalo ada apa" cerita aja jangan di pendem sendiri
+jadi mending kasih tau aku salahnya dmna biar jadi bahan evaluasi aku kedepannya.
 
-aku siap dengerin kamu kapan aja
+kamu juga kalo ada apa" cerita aja jangan di pendem sendiri,
 
-makasii yaa udah mau dengerin aku curhat panjang gini
+aku tau kamu kuat tapi aku juga tau kamu manusia biasa yg butuh temen buat cerita.
 
-jangan lupa semangatt kasih tau aku kapan aku harus kesana
+aku siap dengerin kamu kapan aja, sbnrnya aku tau ko sebagian keluh kesah kamu apa hehe.
+
+anyway tetaplah jadi gadis cantik yg ak kenal yg banyak energi buat cerita,
+
+yang selalu bikin aku senyum sendiri kalo inget kamu,
+
+and i promise you can talk to me about anything and i will always listen
+
+look at me yg selalu ada buat kamu, gmna pun keadaannya.
+
+makasii yaa udah mau luangin waktu udh baca menye menye ini
+
+SEMANGATTTT YA KAMUUUU 
 
 `
 
