@@ -1,0 +1,611 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* ===========================
+   SPLASH
+=========================== */
+
+.splash{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#000046,#1cb5e0);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    z-index:1000;
+}
+
+.logo{
+    font-size:90px;
+    animation:pulse 1.5s infinite;
+}
+
+.splash h1{
+    margin-top:20px;
+    font-size:34px;
+}
+
+.splash p{
+    margin-top:10px;
+    opacity:.9;
+}
+
+.splash button{
+    margin-top:35px;
+}
+
+/* ===========================
+   PHONE
+=========================== */
+
+.phone{
+
+    width:390px;
+
+    max-width:95vw;
+
+    height:90vh;
+
+    max-height:760px;
+
+    background:white;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.2);
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header{
+    background:#0d8d68;
+    color:white;
+    padding:15px;
+    display:flex;
+    align-items:center;
+}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+}
+
+.contact{
+    margin-left:12px;
+}
+
+.contact div{
+    font-weight:bold;
+    font-size:18px;
+}
+
+.contact small{
+    opacity:.85;
+}
+
+/* ===========================
+   CHAT
+=========================== */
+
+.chat{
+    flex:1;
+    background:#ece5dd;
+    padding:18px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Bubble Chat */
+
+.message{
+    background:white;
+    color:#333;
+    padding:12px 16px;
+    border-radius:18px 18px 18px 6px;
+    max-width:78%;
+    margin-bottom:15px;
+    animation:fade .35s;
+    line-height:1.6;
+    align-self:flex-start;
+    word-break:break-word;
+}
+
+.time{
+    display:block;
+    text-align:right;
+    margin-top:6px;
+    font-size:11px;
+    color:#777;
+}
+
+/* Typing */
+
+.typing{
+    background:white;
+    width:75px;
+    padding:12px;
+    border-radius:18px;
+    margin-bottom:15px;
+}
+
+.dot{
+    width:8px;
+    height:8px;
+    display:inline-block;
+    border-radius:50%;
+    background:#999;
+    margin:0 2px;
+    animation:bounce 1.2s infinite;
+}
+
+.dot:nth-child(2){
+    animation-delay:.2s;
+}
+
+.dot:nth-child(3){
+    animation-delay:.4s;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.bottom{
+    height:80px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+button{
+    border:none;
+    background:#25D366;
+    color:white;
+    padding:13px 28px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.25s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   SUCCESS
+=========================== */
+
+.success{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#ff9fc8,#ffd7e7);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:25px;
+}
+
+.heart{
+    font-size:90px;
+    animation:pulse 1.4s infinite;
+}
+
+.success h1{
+    font-size:50px;
+    margin-top:20px;
+}
+
+.success h2{
+    margin-top:15px;
+}
+
+.success p{
+    margin-top:18px;
+    font-size:20px;
+    max-width:400px;
+    line-height:1.7;
+}
+
+/* ===========================
+   UTIL
+=========================== */
+
+.hidden{
+    display:none;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.12);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+@keyframes bounce{
+
+    0%,80%,100%{
+        transform:translateY(0);
+    }
+
+    40%{
+        transform:translateY(-6px);
+    }
+
+}
+/* ===========================
+   PILIHAN
+=========================== */
+
+.pilihan{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    margin-top:10px;
+
+}
+
+#yesBtn{
+
+    background:#25D366;
+
+}
+
+#noBtn{
+
+    background:#ff6b81;
+
+}
+
+/* ===========================
+   SURAT
+=========================== */
+
+.surat{
+    position:fixed;
+    inset:0;
+    width:100vw;
+    height:100vh;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    z-index:100000;
+}
+
+.surat.hidden{
+    display:none;
+}
+
+.kertas{
+    width:520px;
+    max-width:95vw;
+    max-height:85vh;
+    overflow-y:auto;
+    background:#fffdf7;
+    color:#333;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+    line-height:1.8;
+    text-align:left;
+}
+
+.kertas h2{
+    text-align:center;
+    color:#e85d8f;
+    margin-bottom:20px;
+}
+
+.isi-surat{
+    white-space:pre-line;
+    font-size:16px;
+}
+
+#tutupSurat{
+    display:block;
+    margin:25px auto 0;
+    background:#ff6b9d;
+}
+
+.amplop{
+    display:none;
+}
+
+
+/* =====================================================
+   SURAT FISIK - ANIMASI NOMOR 2
+   ===================================================== */
+
+.surat{
+    position:fixed;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(20,10,18,.68);
+    backdrop-filter:blur(5px);
+    z-index:100000;
+    overflow:hidden;
+}
+
+.surat.hidden{
+    display:none;
+}
+
+.surat-scene{
+    position:relative;
+    width:min(560px,94vw);
+    height:min(680px,88vh);
+}
+
+/* ---------- AMPLOP ---------- */
+
+.envelope{
+    position:absolute;
+    width:min(440px,78vw);
+    height:275px;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%) scale(.55);
+    opacity:0;
+    z-index:20;
+    filter:drop-shadow(0 20px 28px rgba(0,0,0,.28));
+}
+
+.env-back{
+    position:absolute;
+    inset:0;
+    border-radius:15px;
+    background:linear-gradient(145deg,#fff7fb,#ffd6e5);
+}
+
+.env-front{
+    position:absolute;
+    inset:0;
+    border-radius:15px;
+    background:linear-gradient(145deg,#ffc3d8,#ffb0ca);
+    clip-path:polygon(0 34%,50% 72%,100% 34%,100% 100%,0 100%);
+    z-index:4;
+}
+
+.env-flap{
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+    height:72%;
+    background:linear-gradient(145deg,#fff0f6,#ffc9dc);
+    clip-path:polygon(0 0,100% 0,50% 73%);
+    transform-origin:50% 0;
+    z-index:6;
+    border-radius:15px 15px 0 0;
+}
+
+.env-letter{
+    position:absolute;
+    left:50%;
+    bottom:28px;
+    width:180px;
+    height:205px;
+    transform:translateX(-50%);
+    border-radius:8px;
+    background:#fffdf7;
+    box-shadow:0 7px 18px rgba(0,0,0,.18);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding-top:25px;
+    font-size:44px;
+    z-index:3;
+}
+
+/* ---------- SURAT UTAMA ---------- */
+
+.final-letter{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:min(520px,90vw);
+    max-height:min(78vh,620px);
+    transform:translate(-50%,-43%) scale(.2);
+    opacity:0;
+    background:#fffdf7;
+    color:#333;
+    border-radius:18px;
+    box-shadow:0 25px 70px rgba(0,0,0,.36);
+    z-index:30;
+    overflow:hidden;
+}
+
+.letter-content{
+    max-height:min(78vh,620px);
+    overflow-y:auto;
+    padding:32px;
+    line-height:1.8;
+    text-align:left;
+}
+
+.final-letter h2{
+    text-align:center;
+    color:#e85d8f;
+    margin-bottom:20px;
+}
+
+.final-letter .isi-surat{
+    white-space:pre-line;
+    font-size:16px;
+}
+
+.final-letter #tutupSurat{
+    display:block;
+    margin:25px auto 0;
+    background:#ff6b9d;
+}
+
+/* ---------- SEQUENCE ---------- */
+
+.surat-scene.play .envelope{
+    animation:
+        envelopeEnter .7s cubic-bezier(.2,.85,.2,1) forwards,
+        envelopeLeave .45s ease 2.75s forwards;
+}
+
+.surat-scene.play .env-flap{
+    animation:openFlap .8s cubic-bezier(.2,.8,.2,1) 1.05s forwards;
+}
+
+.surat-scene.play .env-letter{
+    animation:pullLetter .95s cubic-bezier(.2,.8,.2,1) 1.55s forwards;
+}
+
+.surat-scene.play .final-letter{
+    animation:showFinalLetter 1.05s cubic-bezier(.16,.8,.2,1) 2.65s forwards;
+}
+
+/* ---------- KEYFRAMES ---------- */
+
+@keyframes envelopeEnter{
+    0%{
+        opacity:0;
+        transform:translate(-50%,-50%) scale(.55);
+    }
+    100%{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+}
+
+@keyframes openFlap{
+    0%{
+        transform:rotateX(0deg);
+        z-index:6;
+    }
+    100%{
+        transform:rotateX(180deg);
+        z-index:1;
+    }
+}
+
+@keyframes pullLetter{
+    0%{
+        transform:translateX(-50%) translateY(0);
+    }
+    100%{
+        transform:translateX(-50%) translateY(-185px);
+    }
+}
+
+@keyframes showFinalLetter{
+    0%{
+        opacity:0;
+        transform:translate(-50%,-35%) scale(.2);
+    }
+    60%{
+        opacity:1;
+        transform:translate(-50%,-51%) scale(1.03);
+    }
+    100%{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+}
+
+@keyframes envelopeLeave{
+    from{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+    to{
+        opacity:0;
+        transform:translate(-50%,-43%) scale(.92);
+    }
+}
+
+@media(max-width:600px){
+    .envelope{
+        height:220px;
+    }
+
+    .env-letter{
+        width:140px;
+        height:165px;
+    }
+
+    .letter-content{
+        padding:24px 20px;
+    }
+}
