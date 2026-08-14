@@ -5,138 +5,158 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
-    <title>Website</title>
+    <title>A Little Book For You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
 
     <link rel="stylesheet" href="style.css">
 
 </head>
 
+
 <body>
 
-    <!-- Splash Screen -->
+    <main class="book-wrapper">
 
-    <div id="splash" class="splash">
+        <div class="book" id="book">
 
-        <div class="logo">
-            
-        </div>
+            <!-- =========================
+                 COVER
+            ========================== -->
 
-        <h1>Website orang keren</h1>
+            <section class="page cover">
 
-        <p>Click to the button Start</p>
+                <div class="cover-inner">
 
-        <button id="startBtn">
+                    <div class="cover-top">
+                        <span id="coverSmallTitle"></span>
+                    </div>
 
-            Start
+                    <div class="cover-center">
 
-        </button>
+                        <p class="cover-small">
+                            Written for
+                        </p>
 
-    </div>
+                        <h1 id="coverRecipient"></h1>
 
-    <!-- Phone -->
+                        <div class="cover-line"></div>
 
-    <div id="app" class="phone hidden">
+                        <p
+                            class="cover-subtitle"
+                            id="coverSubtitle"
+                        ></p>
 
-        <!-- Header -->
+                    </div>
 
-        <div class="header">
-
-            <div class="avatar">
-                😊
-            </div>
-
-            <div class="contact">
-
-                <div id="contactName">
-
-                    Kamu
+                    <div class="cover-bottom">
+                        <span id="coverAuthor"></span>
+                    </div>
 
                 </div>
 
-                <small id="status">
+                <div class="cover-spine"></div>
 
-                    Online
+            </section>
 
-                </small>
+
+            <!-- =========================
+                 CONTENT PAGES
+            ========================== -->
+
+            <div id="bookPages"></div>
+
+
+            <!-- =========================
+                 ENDING
+            ========================== -->
+
+            <section class="page paper">
+
+                <div class="page-content ending">
+
+                    <div class="chapter" id="endingLabel"></div>
+
+                    <div class="ending-center">
+
+                        <p class="ending-small">
+                            <span id="endingSmallText"></span>
+                        </p>
+
+                        <h2 id="endingTitle"></h2>
+
+                        <div class="ending-line"></div>
+
+                        <p class="ending-name">
+                            <span id="endingSmallText2"></span>
+                        </p>
+
+                        <h3 id="endingAuthor"></h3>
+
+                    </div>
+
+                    <div class="page-number"></div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- =========================
+             CONTROLS
+        ========================== -->
+
+        <div class="controls">
+
+            <button
+                id="prevBtn"
+                class="nav-btn"
+                disabled
+            >
+                ←
+            </button>
+
+
+            <div class="progress">
+
+                <span id="pageIndicator">
+                    Cover
+                </span>
 
             </div>
 
-        </div>
 
-        <!-- Chat -->
-
-        <div id="chat" class="chat">
-
-        </div>
-
-        <!-- Footer -->
-
-        <div class="bottom">
-
-            <button id="next">
-
-                Lanjut ➜
-
+            <button
+                id="nextBtn"
+                class="nav-btn"
+            >
+                →
             </button>
 
         </div>
 
-    </div>
 
-    <!-- Success -->
-     <div id="surat" class="surat hidden">
+        <p class="instruction">
+            Use the arrows to turn the pages
+        </p>
 
-        <div class="surat-scene">
+    </main>
 
-            <div class="envelope">
-                <div class="env-back"></div>
-                <div class="env-letter">💌</div>
-                <div class="env-flap"></div>
-                <div class="env-front"></div>
-            </div>
 
-            <div class="final-letter">
-                <div class="letter-content">
-                    <h2>Untuk Kamu ❤️</h2>
-                    <div id="isiSurat" class="isi-surat"></div>
-                    <button id="tutupSurat">Tutup ❤️</button>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-    <div id="success" class="success hidden">
-
-        <div class="heart">
-
-            ❤️
-
-        </div>
-
-        <h1>YEAYYYY!! 🥹</h1>
-
-        <h2>makasii ya❤️</h2>
-
-        <p id="akhirText">
-    Nanti aku chat ya 😊
-</p>
-
-<p class="surat-info">
-    Tapi masih ada satu surat buat kamu.
-    <br>
-    Tolong dibaca sampai selesai ya. 🥹
-</p>
-
-<button id="suratBtn" class="hidden">
-    💌 Buka Surat
-</button>
-
-    </div>
-
+    <script src="content.js"></script>
     <script src="script.js"></script>
 
 </body>
